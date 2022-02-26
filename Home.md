@@ -51,6 +51,10 @@ i searched google with these two names to check first whether there are actually
 
 ![image](https://user-images.githubusercontent.com/84546354/155853045-7b4aed11-7bd5-4fee-abcc-fdd8dd78a51c.png)
 
+the problem was data provided population but for these duplicated values not for the original values , by googling it ,i could find total population per every county of them and compare them with values i have
+
+![image](https://user-images.githubusercontent.com/84546354/155854272-58220b20-0264-409e-9cf5-f8cbdecd0e86.png)
+ 
 you can check code for the detailed way i used to handle this issue.
 
 ## * handling similar strings

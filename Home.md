@@ -41,7 +41,7 @@ there were really many columns that wouldn't be useful for analysis
 examples :
 ![image](https://user-images.githubusercontent.com/84546354/155852557-3f7c2d6c-b366-4721-abc1-8c774cd9bc82.png) 
 ![image](https://user-images.githubusercontent.com/84546354/155852586-d941d575-b81b-4226-a1a0-374b916761d2.png)
-##  handling null values
+## *  handling null values
 there were COUNTY's null values and they have been handled by replacing their values to their nearest values using **lead()** and **coalesce()**
 ##  * handling duplicated values
 there were 6 duplicated values in county column in all tables except only one table 

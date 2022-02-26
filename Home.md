@@ -28,5 +28,24 @@ and filtered data by last 5 years from **2018**
 ## * exporting data into sql server
 tables were in csv format and techniques used to export them were s**ql server export and import wizard** and **bulk insert** statement
 
+***
 
+# 3.data cleaning
+## filtering unwanted columns
+there were really many columns that wouldn't be useful for analysis 
+##  cleaning strings
+examples :
+![image](https://user-images.githubusercontent.com/84546354/155852557-3f7c2d6c-b366-4721-abc1-8c774cd9bc82.png) 
+![image](https://user-images.githubusercontent.com/84546354/155852586-d941d575-b81b-4226-a1a0-374b916761d2.png)
+##  handling null values
+there were COUNTY's null values and they have been handled by replacing their values to their nearest values using **lead()** and **coalesce()**
+##  handling duplicated values
+there were 6 duplicated values in county column in all tables except only one table 
+![image](https://user-images.githubusercontent.com/84546354/155852932-22c86259-448c-48d0-8886-985b1c7f1ef0.png)
+
+i searched google with these two names to check first whether there are actually counties in texas or not , and i found that there are 6 counties start with these names "jim" , "san",, when i searched the table with no duplicates with the 6 correct names i actually found them there
+
+![image](https://user-images.githubusercontent.com/84546354/155853045-7b4aed11-7bd5-4fee-abcc-fdd8dd78a51c.png)
+
+you can check code for the detailed way i used to handle this issue
 

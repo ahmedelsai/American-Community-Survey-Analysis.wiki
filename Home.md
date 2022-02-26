@@ -53,5 +53,5 @@ i searched google with these two names to check first whether there are actually
 
 you can check code for the detailed way i used to handle this issue.
 
-## handling similar strings
+## * handling similar strings
 there weren't similar strings

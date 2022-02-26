@@ -31,15 +31,19 @@ tables were in csv format and techniques used to export them were s**ql server e
 ***
 
 # 3.data cleaning
-## filtering unwanted columns
+## * filtering unwanted columns
 there were really many columns that wouldn't be useful for analysis 
-##  cleaning strings
+![image](https://user-images.githubusercontent.com/84546354/155853437-f50fc567-3b21-4692-8b1d-4fde71582be8.png) 
+![image](https://user-images.githubusercontent.com/84546354/155853474-6f589cb9-f6a9-40aa-b231-b34f4a75d32a.png)
+
+
+##  * cleaning strings
 examples :
 ![image](https://user-images.githubusercontent.com/84546354/155852557-3f7c2d6c-b366-4721-abc1-8c774cd9bc82.png) 
 ![image](https://user-images.githubusercontent.com/84546354/155852586-d941d575-b81b-4226-a1a0-374b916761d2.png)
 ##  handling null values
 there were COUNTY's null values and they have been handled by replacing their values to their nearest values using **lead()** and **coalesce()**
-##  handling duplicated values
+##  * handling duplicated values
 there were 6 duplicated values in county column in all tables except only one table 
 ![image](https://user-images.githubusercontent.com/84546354/155852932-22c86259-448c-48d0-8886-985b1c7f1ef0.png)
 
@@ -47,5 +51,7 @@ i searched google with these two names to check first whether there are actually
 
 ![image](https://user-images.githubusercontent.com/84546354/155853045-7b4aed11-7bd5-4fee-abcc-fdd8dd78a51c.png)
 
-you can check code for the detailed way i used to handle this issue
+you can check code for the detailed way i used to handle this issue.
 
+## handling similar strings
+there weren't similar strings
